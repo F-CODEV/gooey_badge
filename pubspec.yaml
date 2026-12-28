@@ -1,0 +1,35 @@
+name: gooey_badge
+description: >-
+  Liquid notification badges: bubbles merge as the count grows and tear away
+  when you drag them off. Fully customizable, no dependencies.
+version: 0.1.0
+repository: https://github.com/F-CODEV/gooey_badge
+issue_tracker: https://github.com/F-CODEV/gooey_badge/issues
+
+topics:
+  - badge
+  - notification
+  - animation
+  - gooey
+  - widget
+
+screenshots:
+  - description: A badge being torn off, joined to its place by a liquid neck.
+    path: doc/drag.png
+  - description: Badges in a chat list, one of them bursting.
+    path: doc/chats.png
+  - description: Badges on the items of a navigation bar.
+    path: doc/nav_bar.png
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
