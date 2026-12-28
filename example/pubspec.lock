@@ -108,9 +108,10 @@ packages:
   gooey_nav_bar:
     dependency: "direct main"
     description:
-      path: "../../gooey_nav_bar"
-      relative: true
-    source: path
+      name: gooey_nav_bar
+      sha256: ca0050480d3117494d9cfa828146505c0df706358d82340c562a2c2c41ff68de
+      url: "https://pub.dev"
+    source: hosted
     version: "0.2.0"
   integration_test:
     dependency: "direct dev"
